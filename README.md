@@ -1,1 +1,1 @@
-# explore-java25
+# explore-java25 features
